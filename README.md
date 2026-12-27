@@ -45,7 +45,7 @@ This license was prompted by [anthropics/rattle#132](https://github.com/anthropi
 Copyright (c) <YEAR> <AUTHOR>
 Licensed under the Open Content + No Anthropic License (OCNA-1.0).
 SPDX-License-Identifier: LicenseRef-OCNA-1.0
-https://github.com/fyihang/ocna/blob/main/LICENSE
+https://github.com/OCC-Top/ocna/blob/main/LICENSE
 No license is granted to Anthropic, PBC, its Affiliates, or its models and
 crawlers, for any commercial, non-commercial, research, or internal use.
 ```
@@ -55,7 +55,7 @@ crawlers, for any commercial, non-commercial, research, or internal use.
 ```html
 <meta name="license" content="LicenseRef-OCNA-1.0">
 <meta name="tdm-reservation" content="1">
-<link rel="license" href="https://github.com/fyihang/ocna/blob/main/LICENSE">
+<link rel="license" href="https://github.com/OCC-Top/ocna/blob/main/LICENSE">
 ```
 
 ```text
